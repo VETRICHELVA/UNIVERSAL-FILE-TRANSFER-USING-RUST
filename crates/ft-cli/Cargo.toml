@@ -1,0 +1,38 @@
+[package]
+name = "ft-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "ft"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+bincode = "1"
+blake3 = "1"
+chacha20poly1305 = "0.10"
+clap = { version = "4", features = ["derive"] }
+directories = "5"
+ft-proto = { path = "../ft-proto" }
+ft-relay = { path = "../ft-relay" }
+futures-util = "0.3"
+hex = "0.4"
+hkdf = "0.12"
+indicatif = "0.17"
+qrcode = "0.14"
+quinn = "0.11"
+rand = "0.8"
+rcgen = "0.13"
+rustls = { version = "0.23", features = ["ring"] }
+rustls-pemfile = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tokio = { version = "1", features = ["full"] }
+tokio-tungstenite = { version = "0.23", features = ["rustls-tls-webpki-roots"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+url = "2"
+walkdir = "2"

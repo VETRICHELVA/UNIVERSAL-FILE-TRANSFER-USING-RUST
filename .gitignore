@@ -1,0 +1,7 @@
+/target/
+/UNIVERSAL-FILE-TRANSFER-USING-RUST/
+/.idea/
+/.vscode/
+*.log
+*.tmp
+.DS_Store
